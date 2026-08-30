@@ -1,0 +1,22 @@
+{
+  "interface": "Wi-Fi",
+  "sample_interval_seconds": 2,
+  "traffic_duration_seconds": 30,
+  "ping_interval_seconds": 2,
+  "sliding_window": 10,
+  "ping_rounds": 10,
+  "capture_packets": 100,
+  "targets": [
+    "10.191.113.21",
+    "8.8.8.8",
+    "google.com"
+],
+  "thresholds": {
+    "throughput_kbps": 5000,
+    "rtt_ms": 100,
+    "packet_loss_percent": 20
+  },
+  "history_csv": "network_history.csv",
+  "alert_log": "alerts.log",
+  "chart_png": "throughput_history.png"
+}
